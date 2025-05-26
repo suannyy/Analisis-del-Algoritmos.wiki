@@ -1,201 +1,312 @@
-<h1 align="center">📘 Algoritmia Elemental</h1>
+<h1 align="center"> Algoritmia Elemental</h1>
 
-Bienvenido a esta wiki interactiva sobre **Algoritmia Elemental**, una introducción clara, estructurada y didáctica al mundo de los algoritmos.  
-Aquí aprenderás desde qué es un algoritmo hasta cómo evaluar su eficiencia, acompañado de ejemplos, explicaciones y ejercicios.
 
----
+# 📘 SEMANA 1 - Algoritmia Elemental
 
-## 🧾 Índice
+## 🔹 1.1. Preliminares
 
-1. [🔢 ¿Qué es un algoritmo?](#-qué-es-un-algoritmo)
-2. [🧠 Tipos de algoritmos](#-tipos-de-algoritmos)
-3. [💡 Ejemplos de algoritmos](#-ejemplos-de-algoritmos)
-4. [📂 1. Algoritmia Elemental](#-1-algoritmia-elemental)
-   - [📏 1.1 Preliminares](#-11-preliminares)
-     - [🧮 1.1.1 Notación](#-111-notación)
-     - [❌ 1.1.2 Contradicción](#-112-contradicción)
-     - [📐 1.1.3 Inducción matemática](#-113-inducción-matemática)
-     - [🧩 1.1.4 Problemas](#-114-problemas)
-   - [⚙️ 1.2 Eficiencia de los algoritmos](#-12-eficiencia-de-los-algoritmos)
-   - [⚖️ 1.3 Caso medio](#-13-caso-medio)
-   - [📉 1.4 Caso peor](#-14-caso-peor)
-   - [🔧 1.5 Operación elemental](#-15-operación-elemental)
+### 📝 1.1.1. Notación
+La notación es el lenguaje que permite expresar formalmente ideas en algoritmia. Algunos símbolos comunes son:
+
+- ∧ : y (conjunción)
+- ∨ : o (disyunción)
+- ¬ : negación
+- ⇒ : implicación
+- ⇔ : equivalencia
+- ∀ : para todo
+- ∃ : existe
+
+> **Ejemplo:**  
+> ∀n ∈ ℕ, n(n+1)/2 = 1 + 2 + ... + n
 
 ---
 
-## 🔢 ¿Qué es un algoritmo?
+### 🧩 1.1.2. Contradicción
+Es una técnica de demostración indirecta. Se parte de la negación de lo que se desea probar, y se llega a una contradicción lógica.
 
-Un **algoritmo** es una secuencia ordenada y finita de pasos definidos que permite resolver un problema específico o realizar una tarea.
-
-### 🧩 Características clave
-
-- **Finitud**: Termina en un número finito de pasos.
-- **Definición precisa**: Cada paso debe estar claramente definido.
-- **Entrada y salida**: Tiene datos de entrada y produce al menos una salida.
-- **Efectividad**: Cada paso puede ser ejecutado en un tiempo finito con recursos limitados.
-
-### ✨ Ejemplo simple en pseudocódigo
-
-```pseudo
-Inicio
-  Leer A, B
-  Resultado = A + B
-  Escribir Resultado
-Fin
-```
+> **Ejemplo clásico:**  
+> Demostrar que √2 es irracional.  
+> 1. Suponer que √2 es racional.  
+> 2. Expresarlo como fracción irreducible a/b.  
+> 3. Llegar a contradicción: a y b son pares ⇒ fracción no es irreducible.
 
 ---
 
-## 🧠 Tipos de algoritmos
-
-### 🧱 Según la estructura de control
-
-- **Secuencial**: Se ejecuta una instrucción tras otra.
-- **Condicional**: Incluye decisiones (if-else).
-- **Iterativo**: Repite acciones con bucles (for, while).
-
-### 🧠 Según el paradigma de diseño
-
-- **Divide y vencerás**: Divide el problema en subproblemas más pequeños.
-- **Voraces (Greedy)**: Toma la mejor decisión local esperando una solución óptima global.
-- **Programación dinámica**: Guarda resultados intermedios para evitar cálculos repetidos.
-- **Backtracking**: Prueba y error con retroceso cuando una solución no funciona.
-- **Fuerza bruta**: Prueba todas las combinaciones posibles.
-
----
-
-## 💡 Ejemplos de algoritmos
-
-### 👋 Saludo básico en Python
-
-```python
-nombre = input("¿Cómo te llamas?")
-print(f"Hola, {nombre}")
-```
-
-### 🔁 Suma de los primeros 100 números
-
-```python
-suma = sum(range(1, 101))
-print("La suma es:", suma)
-```
-
----
-
-## 📂 1. Algoritmia Elemental
-
-### 📏 1.1 Preliminares
-
-#### 🧮 1.1.1 Notación
-
-En análisis algorítmico usamos:
-
-- **O(n)**: Cota superior → "A lo sumo"
-- **Ω(n)**: Cota inferior → "Al menos"
-- **Θ(n)**: Cota ajustada → "Exactamente"
-
-Esto nos permite predecir el comportamiento del algoritmo según crece la entrada.
-
-| Algoritmo | Notación Big-O |
-|----------|----------------|
-| Búsqueda lineal | O(n) |
-| Búsqueda binaria | O(log n) |
-| Ordenamiento burbuja | O(n²) |
-
----
-
-#### ❌ 1.1.2 Contradicción
-
-Una técnica de demostración que consiste en asumir lo contrario de lo que se quiere demostrar y llegar a una contradicción lógica.
-
-<details>
-<summary>🧪 Ejemplo: √2 es irracional</summary>
-
-1. Supongamos que √2 es racional: √2 = a/b  
-2. Entonces 2 = a²/b² → a² = 2b²  
-3. a debe ser par → a = 2k  
-4. Entonces b también sería par  
-5. Contradicción: a y b no son primos entre sí  
-✅ Por lo tanto, √2 es irracional.
-</details>
-
----
-
-#### 📐 1.1.3 Inducción matemática
-
-Se usa para demostrar que una propiedad P(n) es verdadera para todo n ∈ ℕ.
+### 🧮 1.1.3. Inducción matemática
+La inducción es útil para demostrar propiedades que dependen de números naturales.
 
 Pasos:
-1. **Caso base**: Verificamos que se cumple para n = 1.
-2. **Hipótesis inductiva**: Suponemos que P(k) es cierta.
-3. **Paso inductivo**: Demostramos que P(k+1) también lo es.
+1. **Base**: Probar que se cumple para n = 1.
+2. **Hipótesis inductiva**: Suponer que se cumple para n = k.
+3. **Paso inductivo**: Probar que se cumple para n = k + 1.
 
-<details>
-<summary>🔍 Ejemplo: Suma de los primeros n enteros</summary>
-
-Demostrar que:  
-`1 + 2 + ... + n = n(n+1)/2`
-
-**Base:** n=1 → `1 = 1(1+1)/2 = 1` ✅  
-**Hipótesis:** Supongamos cierto para n=k  
-**Paso inductivo:** Demostrar para n=k+1  
-`1 + 2 + ... + k + (k+1) = (k(k+1)/2) + (k+1) = (k+1)(k+2)/2` ✅  
-</details>
+> **Ejemplo:**  
+> Probar que:  
+> `1 + 2 + ... + n = n(n + 1)/2`
 
 ---
 
-#### 🧩 1.1.4 Problemas
+### ❓ 1.1.4. Problemas
+1. Demostrar que `1 + 3 + 5 + ... + (2n - 1) = n^2`
+2. Probar por contradicción que no existen enteros a y b tales que a^2 = 3b^2.
+3. Usar inducción para demostrar que `2^n > n^2` para `n ≥ 5`.
 
-- 🔍 Demuestra por contradicción que √3 es irracional.
-- 📐 Usa inducción para mostrar que `2ⁿ > n²` para `n ≥ 5`.
-- 💡 Interpreta `O(n log n)` en términos prácticos.
 
----
+# 📘 SEMANA 2 - Eficiencia y Caso Medio
 
-### ⚙️ 1.2 Eficiencia de los algoritmos
+## 🔹 1.2. Eficiencia de los algoritmos
 
-Evalúa el uso de **tiempo** y **espacio** en función del tamaño de entrada n.
+La eficiencia mide cuántos recursos (tiempo/espacio) consume un algoritmo al procesar una entrada de tamaño `n`.
 
-#### ⏳ Tipos de eficiencia:
-
-- **Eficiencia temporal**: Tiempo requerido.
-- **Eficiencia espacial**: Memoria requerida.
-
-#### 📊 Complejidades comunes:
-
+### 🔸 Tipos de complejidad temporal
 - Constante: O(1)
-- Logarítmica: O(log n)
 - Lineal: O(n)
 - Cuadrática: O(n²)
-- Exponencial: O(2ⁿ)
+- Logarítmica: O(log n)
+- Exponencial: O(2^n)
+
+> **Ejemplo en pseudocódigo:**
+```python
+for i in range(n):
+    print(i)  # O(n)
+```
 
 ---
 
-### ⚖️ 1.3 Caso medio
+## 🔹 1.3. Caso medio
 
-Describe el **comportamiento promedio** del algoritmo en una entrada aleatoria.
+Se refiere al comportamiento promedio del algoritmo sobre todas las entradas posibles, bajo una distribución de probabilidad.
 
-> Ejemplo: En una lista desordenada de tamaño `n`, una búsqueda lineal toma `n/2` pasos en promedio.
+> **Ejemplo:**  
+> En búsqueda secuencial en un arreglo sin ordenar:  
+> - Caso mejor: O(1)  
+> - Caso peor: O(n)  
+> - Caso medio: O(n/2) ≈ O(n)
+
+
+# 📘 SEMANA 5 - Notación Omega, Theta y Asintótica Condicional
+
+## 🔹 2.2. Notación Omega (Ω)
+Representa la cota inferior del crecimiento:
+
+> f(n) ∈ Ω(g(n)) ⇔ ∃ c > 0 y n₀ tal que ∀ n ≥ n₀, f(n) ≥ c·g(n)
+
+## 🔹 2.3. Notación Theta (Θ)
+Describe una cota ajustada (superior e inferior):
+
+> f(n) ∈ Θ(g(n)) ⇔ f(n) ∈ O(g(n)) ∧ f(n) ∈ Ω(g(n))
+
+> **Ejemplo:**  
+> Si `f(n) = 3n + 2`, entonces `f(n) ∈ Θ(n)`
+
+## 🔹 2.4. Notación asintótica condicional
+Se refiere al análisis asintótico de algoritmos bajo supuestos específicos.
+
+> **Ejemplo:**  
+> QuickSort:  
+> - Caso medio (con entradas aleatorias): O(n log n)  
+> - Peor caso (lista ordenada): O(n²)
+
+
+# 📘 SEMANA 6 - Estructuras de Control
+
+## 🔹 3.1. Estructuras de control
+
+El tiempo de ejecución de un algoritmo está fuertemente influenciado por sus estructuras de control: secuencias, decisiones y bucles.
 
 ---
 
-### 📉 1.4 Caso peor
+## ▶️ Estructuras Secuenciales
 
-Evalúa el **peor escenario posible**.
+Las instrucciones se ejecutan una tras otra.
 
-> Ejemplo: En el peor caso de búsqueda lineal, el elemento no está → se revisan todos los `n` elementos.
-
-> Usamos **Big-O** para representar este caso.
-
----
-
-### 🔧 1.5 Operación elemental
-
-Unidad básica de medida: suma, comparación, asignación, etc.
-
-Contar operaciones elementales permite estimar cuántos recursos consume un algoritmo.
-
-> Ejemplo: En `for i in range(n): total += i`, se hacen `n` sumas = `n` operaciones elementales.
+### 🧪 Ejemplo en Java:
+```java
+int a = 10;
+int b = 5;
+int suma = a + b;
+System.out.println("Suma: " + suma);  // Complejidad: O(1)
+```
 
 ---
 
+## 🔁 Estructuras Iterativas
+
+Se repiten instrucciones. La complejidad depende del número de iteraciones y del contenido del cuerpo del bucle.
+
+### 🔸 Bucle simple:
+```java
+for (int i = 0; i < n; i++) {
+    System.out.println(i);  // O(n)
+}
+```
+
+### 🔸 Bucle anidado:
+```java
+for (int i = 0; i < n; i++) {
+    for (int j = 0; j < n; j++) {
+        System.out.println(i + "," + j);  // O(n^2)
+    }
+}
+```
+
+### 🔸 Bucle con incremento logarítmico:
+```java
+for (int i = 1; i < n; i *= 2) {
+    System.out.println(i);  // O(log n)
+}
+```
+
+---
+
+## 🔀 Estructuras Condicionales
+
+Controlan el flujo de acuerdo a condiciones booleanas.
+
+### 🔸 Ejemplo:
+```java
+if (x > 0) {
+    System.out.println("Positivo");  // O(1)
+} else {
+    System.out.println("No positivo");  // O(1)
+}
+```
+
+En análisis, se toma el **camino más costoso**:  
+`O(max(cost_if, cost_else))`
+
+---
+
+## 🧠 Combinación de estructuras
+
+Un algoritmo real usualmente mezcla varios tipos de estructuras.
+
+### 🔸 Ejemplo completo:
+```java
+public static void analizar(int[] array) {
+    int suma = 0;
+    for (int i = 0; i < array.length; i++) {   // O(n)
+        if (array[i] % 2 == 0) {               // O(1)
+            suma += array[i];                 // O(1)
+        }
+    }
+    System.out.println("Suma de pares: " + suma);  // O(1)
+}
+```
+Complejidad total: **O(n)**
+
+---
+
+## 🧮 Resumen de complejidades comunes
+
+| Estructura        | Complejidad |
+|-------------------|-------------|
+| Secuencial        | O(1)        |
+| Bucle simple      | O(n)        |
+| Bucle anidado     | O(n²)       |
+| Bucle logarítmico | O(log n)    |
+| Combinaciones     | Depende del caso |
+
+---
+
+## ✅ Buenas prácticas
+
+- Evitar bucles anidados innecesarios.
+- Usar estructuras condicionales claras.
+- Analizar siempre el caso más costoso.
+
+# 📚 Semana 7 - Análisis de Algoritmos
+
+## 🧠 3. Análisis de algoritmos
+
+El análisis de algoritmos es una técnica utilizada para describir y comparar la eficiencia de algoritmos. Se centra principalmente en:
+
+- ⏱️ **Tiempo de ejecución:** cuánto tarda el algoritmo en completarse.
+- 💾 **Uso de memoria:** cuánta memoria consume.
+- 📈 **Escalabilidad:** cómo se comporta el algoritmo cuando aumentan los datos de entrada.
+
+Tipos de análisis:
+
+- 😱 **Caso peor (worst-case):** el tiempo máximo que puede tardar.
+- 😊 **Caso mejor (best-case):** el tiempo mínimo que puede tardar.
+- 😐 **Caso medio (average-case):** el tiempo promedio esperado para una entrada aleatoria.
+- 🔁 **Análisis amortizado:** analiza el costo promedio por operación a lo largo de una secuencia.
+
+---
+
+## 📊 3.2. Análisis del caso medio
+
+El análisis del caso medio intenta estimar el tiempo de ejecución promedio de un algoritmo, suponiendo una distribución de probabilidades sobre todas las entradas posibles.
+
+### 📌 Ejemplo: Búsqueda lineal
+
+Para un arreglo desordenado con `n` elementos, el algoritmo de búsqueda lineal tiene:
+
+- ✅ **Mejor caso:** el elemento está en la primera posición → **O(1)**
+- ❌ **Peor caso:** el elemento no está en el arreglo → **O(n)**
+- ⚖️ **Caso medio:** el elemento está en una posición aleatoria → **O(n/2) = O(n)**
+
+### 🔍 Consideraciones
+
+- Requiere supuestos razonables sobre la distribución de las entradas.
+- Puede no reflejar el comportamiento en aplicaciones del mundo real.
+- Más útil en algoritmos que se usan con datos aleatorios o variados.
+
+---
+
+## ⚙️ 3.3. Análisis amortizado
+
+El análisis amortizado analiza el tiempo promedio por operación en el peor caso de una secuencia de operaciones.
+
+### 🧮 Métodos principales:
+
+1. 📐 **Método agregado:** calcula el costo total y lo divide entre el número de operaciones.
+2. 💳 **Método contable:** asigna un "crédito" por operación, guardando para operaciones futuras.
+3. 🔋 **Método del potencial:** usa una función potencial para representar "energía" almacenada.
+
+### 📌 Ejemplo: vector dinámico
+
+Al agregar elementos a un arreglo dinámico como `ArrayList`, ocasionalmente hay que redimensionarlo. Aunque una redimensión es costosa, el análisis amortizado muestra que el costo promedio por inserción sigue siendo **O(1)**.
+
+---
+
+## 📐 3.4. Recurrencias
+
+Una recurrencia es una ecuación que define una función en términos de su valor en entradas más pequeñas.
+
+### 📌 Ejemplo: Mergesort
+
+```
+T(n) = 2T(n/2) + cn
+```
+
+- `2T(n/2)` → llamadas recursivas
+- `cn` → combinación
+
+### 🔧 Métodos para resolver recurrencias:
+
+1. 🧩 **Sustitución:** conjetura y prueba por inducción.
+2. 🌳 **Árbol de recurrencia:** visualiza el tiempo total por nivel.
+3. 📏 **Teorema Maestro (Master Theorem):** fórmula general para:
+
+```
+T(n) = aT(n/b) + f(n)
+```
+
+#### ✅ Casos del Teorema Maestro
+
+- Si `f(n) = O(n^log_b(a - ε))`, entonces `T(n) = Θ(n^log_b(a))`
+- Si `f(n) = Θ(n^log_b(a))`, entonces `T(n) = Θ(n^log_b(a) * log n)`
+- Si `f(n) = Ω(n^log_b(a + ε))` (y condición técnica), entonces `T(n) = Θ(f(n))`
+
+### 📌 Ejemplo aplicado:
+
+```
+T(n) = 2T(n/2) + n
+a = 2, b = 2, f(n) = n
+→ log_b(a) = log_2(2) = 1 → f(n) = Θ(n^1)
+
+→ Caso 2 → T(n) = Θ(n log n)
+```
+
+---
