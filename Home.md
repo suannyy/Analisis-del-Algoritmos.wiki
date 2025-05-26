@@ -84,6 +84,87 @@ Se refiere al comportamiento promedio del algoritmo sobre todas las entradas pos
 > - Caso medio: O(n/2) ≈ O(n)
 
 
+# 🗓️ Semana 3 - Fundamentos del Análisis de Algoritmos
+
+## 📘 1. Fundamentos
+
+El estudio de los algoritmos comienza con la comprensión de los fundamentos: cómo medimos la eficiencia, qué operaciones son relevantes y cómo clasificamos el rendimiento.
+
+Se consideran dos factores principales:
+
+- **Tiempo de ejecución (complejidad temporal)** ⏱️
+- **Uso de memoria (complejidad espacial)** 💾
+
+Estos fundamentos permiten comparar algoritmos de manera objetiva.
+
+---
+
+## 😱 1.4. Caso Peor
+
+El **caso peor (worst-case)** analiza la ejecución del algoritmo en la situación más desfavorable posible. Es especialmente importante en sistemas donde el rendimiento mínimo garantizado es crítico (por ejemplo, sistemas en tiempo real).
+
+### 📌 Ejemplo: Búsqueda lineal
+
+Supongamos una búsqueda en un arreglo desordenado con `n` elementos.
+
+```python
+def busqueda_lineal(arr, x):
+    for i in range(len(arr)):
+        if arr[i] == x:
+            return i
+    return -1
+```
+
+- 🟢 **Mejor caso:** el elemento está al inicio → O(1)
+- 🔴 **Peor caso:** el elemento está al final o no está → O(n)
+
+### 💡 Importancia
+
+- Permite garantizar límites superiores.
+- Es útil en aplicaciones donde la predictibilidad es crucial.
+
+---
+
+## ⚙️ 1.5. Operación elemental
+
+Una **operación elemental** es la unidad básica de trabajo en un algoritmo. Es una operación cuya complejidad se considera constante, es decir, toma el mismo tiempo sin importar el tamaño de la entrada.
+
+### 🔧 Ejemplos comunes:
+
+- Comparaciones (`==`, `<`, `>`)
+- Asignaciones (`=`, `+=`)
+- Acceso a elementos en un arreglo (`arr[i]`)
+- Operaciones aritméticas (`+`, `-`, `*`, `/`)
+
+### 🧠 ¿Por qué son importantes?
+
+- Sirven como base para contar operaciones totales.
+- Permiten construir funciones de complejidad como `T(n)`, que indica cuántas operaciones elementales se ejecutan en función del tamaño `n`.
+
+### 📌 Ejemplo
+
+```python
+suma = 0
+for i in range(n):
+    suma += i
+```
+
+Contamos:
+- `n` iteraciones
+- `n` sumas
+- Total: O(n) operaciones elementales
+
+---
+
+## 🧮 Conclusión
+
+Comprender el caso peor y las operaciones elementales permite analizar algoritmos con mayor precisión y establecer una base para estudios más avanzados como análisis promedio, amortizado o recurrencias.
+
+
+
+---
+
+
 # 📘 SEMANA 5 - Notación Omega, Theta y Asintótica Condicional
 
 ## 🔹 2.2. Notación Omega (Ω)
