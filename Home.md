@@ -391,3 +391,123 @@ a = 2, b = 2, f(n) = n
 ```
 
 ---
+# 📚 Semana 9 - Algoritmos Voraces
+
+## ⚙️ 1. Algoritmos Voraces
+
+Los algoritmos voraces se utilizan para resolver problemas de optimización. En cada paso, toman la mejor decisión local posible con la esperanza de encontrar una solución óptima global. Son simples y eficientes, aunque no siempre garantizan una solución perfecta.
+
+### ✨ 1.1 Características de los Algoritmos Voraces
+- ✅ Toman decisiones óptimas locales en cada etapa.
+- 🔁 No reconsideran decisiones pasadas.
+- 🚀 Generalmente tienen una complejidad baja.
+- ❗ Requieren prueba de optimalidad para asegurar que la solución es correcta.
+
+### 🧩 1.2 Grafos No Dirigidos
+- Se usan en problemas como el Árbol de Recubrimiento Mínimo (MST).
+- 🔧 Algoritmos clásicos:
+  - **Prim:** elige el vértice más cercano al árbol ya construido.
+  - **Kruskal:** ordena las aristas y añade las de menor peso sin formar ciclos.
+- 🔍 Aplicaciones: diseño de redes, conexiones eléctricas, minimización de costos.
+
+---
+
+# 📚 Semana 10 - Algoritmos Voraces (Continuación)
+
+## 🔁 1. Algoritmos Voraces
+
+### 🧭 1.1 Grafos Dirigidos
+- Los arcos tienen dirección: de un nodo a otro.
+- 🎯 Problemas clásicos:
+  - **Dijkstra:** encuentra el camino más corto desde una fuente a todos los nodos (solo pesos positivos).
+  - **Bellman-Ford:** permite pesos negativos, aunque es más lento.
+- 🌐 Aplicaciones: navegación GPS, análisis de redes, rutas más cortas.
+
+---
+
+# 📚 Semana 11 - Algoritmos Divide y Vencerás
+
+## 🔨 1. Algoritmos Divide y Vencerás
+
+Esta técnica divide el problema en subproblemas más pequeños, los resuelve de forma recursiva y luego combina los resultados. Es muy efectiva en algoritmos recursivos y estructuras ordenadas.
+
+### 🔍 1.1 Búsqueda Binaria
+- 💡 Utilizada en arreglos ordenados.
+- Paso a paso:
+  1. Verifica el elemento central.
+  2. Elimina la mitad que no contiene el objetivo.
+  3. Repite sobre la mitad restante.
+- 🧠 Complejidad: **O(log n)**
+- ❗ Condición: el arreglo debe estar previamente ordenado.
+
+---
+
+# 📚 Semana 12 - Algoritmos Divide y Vencerás
+
+## 🔎 1. Algoritmos Divide y Vencerás
+
+### 🔍 1.1 Búsqueda Binaria (Revisión)
+- Se implementa de forma iterativa o recursiva.
+- Es uno de los algoritmos más eficientes para búsqueda en estructuras ordenadas.
+
+### 📦 1.2 Ordenación
+- Métodos que aplican divide y vencerás para ordenar datos.
+- ✂️ **Mergesort:**
+  - Divide el arreglo en mitades.
+  - Ordena recursivamente cada mitad.
+  - Combina los resultados.
+- ⚡ **Quicksort:**
+  - Elige un pivote.
+  - Divide en elementos menores y mayores que el pivote.
+  - Ordena recursivamente.
+- ⏱️ Complejidad promedio: **O(n log n)**
+
+---
+
+# 📚 Semana 13 - Algoritmos Divide y Vencerás (III)
+
+## 🧠 1. Algoritmos Divide y Vencerás
+
+### 🧮 1.2 Mediana
+- Encuentra la mediana de un conjunto de datos de forma eficiente.
+- 🔍 Algoritmo de mediana de medianas tiene complejidad lineal en el peor caso.
+- Utilizado como subrutina en algoritmos de selección.
+
+### ✖️ 1.3 Multiplicación de Matrices
+- Multiplicación clásica: **O(n³)**
+- 📉 Algoritmo de Strassen:
+  - Divide matrices en submatrices.
+  - Realiza menos multiplicaciones.
+  - Complejidad: **O(n^2.81)**
+
+---
+
+# 📚 Semana 14 - Algoritmos Probabilistas
+
+## 🎲 1. Algoritmos Probabilistas
+
+Utilizan aleatoriedad para decidir los pasos que se deben tomar. A menudo son más rápidos y sencillos que sus equivalentes deterministas.
+
+### ⏳ 1.2 Tiempo Esperado
+- Se analiza el tiempo promedio de ejecución.
+- Útil cuando el análisis del peor caso no es representativo.
+- Considera la probabilidad de cada camino de ejecución.
+
+### 🧮 1.3 Algoritmos Numéricos
+- Aplican técnicas probabilísticas en problemas numéricos.
+- Ejemplo: cálculo aproximado de pi usando el método Monte Carlo.
+
+---
+
+# 📚 Semana 15 - Algoritmos Probabilistas (II)
+
+## 🎲 1. Algoritmos Probabilistas
+
+### 🔢 1.2 Algoritmos de Monte Carlo
+- Utilizan aleatoriedad y devuelven una respuesta con cierta probabilidad de error.
+- Cuanto más tiempo se ejecutan, menor es la probabilidad de error.
+- 🌟 Ejemplo: Test de primalidad de Miller-Rabin.
+- 🧠 Se diferencian de los Algoritmos de Las Vegas (que siempre dan la respuesta correcta, pero con tiempo aleatorio).
+
+---
+
